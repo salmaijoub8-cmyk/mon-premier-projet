@@ -10,7 +10,7 @@
 /**
  * @brief Fonction principale
  * @return Code de sortie
- */
+ 
 int main() {
     int x = 10, y = 5;
 
@@ -37,4 +37,3 @@ int main() {
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
 
     return 0;
-}
