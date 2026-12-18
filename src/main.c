@@ -37,4 +37,6 @@ int main() {
     printf("Addition : %d + %d = %d\n", x, y, addition(x, y));
 
    printf("2 puissance 3 = %d\n", puissance(2, 3));
-    return 0;
+    printf("\nTest division par zero :\n");
+printf("Division : %d / %d impossible (division par zero)\n", 10, 0);
+return 0;
